@@ -9,23 +9,23 @@
 
 :root{
     /* CANTOS ARREDONDADOS */
-    --borda-superior-direita: 10px;
-    --borda-superior-esquerda: 10px;
-    --borda-inferior-direita: 10px;
-    --borda-inferior-esquerda: 10px;
+    --borda-superior-direita: 8px;
+    --borda-superior-esquerda: 8px;
+    --borda-inferior-direita: 8px;
+    --borda-inferior-esquerda: 8px;
 }
 
 body, html{
     background-color: #5f2c82;
     min-height: 100vh;
-    width: 100vw;
+    width: 100%;
 
 }
 
 main{
     position: relative;
     min-height: 100vh;
-    width: 100vw;
+    width: 100%;
 }
 
 section#login{
@@ -40,7 +40,6 @@ section#login{
 
     transform: translate(-50%, -50%);
     background-color: white;
-    
 
     max-width: 400px;
     width: 95vw;
@@ -173,8 +172,7 @@ form a.botao:hover{
 /* CLASSE */
 
 .destaque{
-    border-radius: 5px;
-    background-color: rgba(210, 105, 30, 0.153);
+    background-color: rgba(210, 105, 30, 0.104);
     color: black;
     font-weight: bolder;
     padding: 0 5px;
