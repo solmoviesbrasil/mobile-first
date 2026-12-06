@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="../estilos/mobile002/style.css" media="all">
+    <link rel="stylesheet" href="../estilos/mobile002/media-query.css" media="screen">
+</head>
+<body id="corpo" onresize="moveu_tela()">
+    <header>
+        
+        <h1>Meu Site</h1>
+        <menu>
+            <span id="menu" class="material-symbols-outlined" onclick="open_menu()">menu</span>
+            <nav>
+                <ul id="menu_burger">
+                    <li><a href="#">Opção 1</a></li>
+                    <li><a href="#">Opção 2</a></li>
+                    <li><a href="#">Opção 3</a></li>
+                    <li><a href="#">Opção 4</a></li>
+                    <li><a href="#">Opção 5</a></li>
+                </ul>
+            </nav>
+        </menu>
+    </header>
+    <main>
+        <section class="inicio">
+            <h2>Testando media queries</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam quas voluptatibus debitis. Quam, doloremque laudantium! Error, maxime nostrum iure quis ipsam, consectetur rem, ut possimus reprehenderit necessitatibus amet deserunt deleniti!  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Debitis ipsa laudantium a ad, repudiandae dolore vel tempora blanditiis ipsam consectetur, quidem molestias perspiciatis neque obcaecati enim iste corporis exercitationem excepturi.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt tenetur, reiciendis cupiditate excepturi incidunt aspernatur, alias architecto fuga doloribus, at eligendi. Itaque, aspernatur esse soluta qui obcaecati autem voluptas repudiandae. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium soluta dolores eaque possimus, non beatae enim itaque eius alias nobis quos minus distinctio? Eligendi rerum impedit animi doloribus pariatur est.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae ullam doloremque amet commodi, quibusdam itaque hic voluptas qui impedit ducimus cum eaque, ratione eveniet accusantium, fugiat porro odit maiores est. Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia voluptatibus repudiandae, laboriosam vero exercitationem optio debitis asperiores delectus! Alias fuga culpa inventore veniam labore exercitationem hic deleniti esse nisi sit.</p>
+        </section>
+    </main>
+    <script>
+        function moveu_tela(){
+            if(window.innerWidth >= 768){
+                menu_burger.style.display = 'block';
+            }else{
+                menu_burger.style.display = 'none';
+            }
+        }
+        function open_menu(){
+            let estado = menu_burger.style.display
+            menu_burger.style.display = estado == 'none' ? 'block' : 'none';    
+        }
+    </script>
+</body>
+</html>

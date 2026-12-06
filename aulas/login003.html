@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - el hero</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    <link rel="stylesheet" href="../estilos/login003/login.css" media="screen">
+    
+</head>
+<body>
+    <main>
+        <form action="cadastro.php" method="post" autocomplete="on" id="formulario">
+            <span onclick="fechar_login()" class="material-symbols-outlined close">close</span>   
+            <div>
+                <div id="texto">                          
+                    <h1>Login</h1>
+                    <p>Garanta seu acesso ao El Hero e se divirta jogando com a nossa comunidade.</p>
+                    <fieldset>
+                        <p>
+                            <label>
+                                <span class="material-symbols-outlined">person</span>
+                                <input type="email" name="email" id="id_email" required placeholder="Email válido" autocomplete="email" maxlength="80">
+                            </label>
+                        </p>
+                        <p>
+                            <label>
+                                <span class="material-symbols-outlined">key</span>
+                                <input type="password" name="senha" id="id_senha" required minlength="8" maxlength="30" placeholder="sua senha" autocomplete="current-password" >
+                            </label>
+                        </p>
+                    </fieldset>
+                    <p>
+                        <label>
+                            <input type="submit" value="Entrar" class="final">
+                        </label>
+                    </p>
+                    
+                    <button id="esqueci_senha" class="final">Esqueci a senha</button>
+                </div>  
+            </div>
+            <img src="../imagens/img-login.jpg" alt="Imagem de login - El Hero">
+        </form>
+    </main>
+    <script>
+        function fechar_login(){
+            formulario.style.display = 'none';
+   
+        }
+    </script>
+</body>
+</html>

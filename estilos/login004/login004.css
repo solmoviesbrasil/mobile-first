@@ -1,0 +1,87 @@
+@charset "UTF-8";
+
+*{
+    font-family: system-ui, -apple-system, sans-serif;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root{
+    /* CANTOS ARREDONDADOS */
+    --borda-superior-direita: 10px;
+    --borda-superior-esquerda: 10px;
+    --borda-inferior-direita: 10px;
+    --borda-inferior-esquerda: 10px;
+}
+
+body, html{
+    background-color: #5f2c82;
+    min-height: 100vh;
+    width: 100vw;
+
+}
+
+main{
+    position: relative;
+    min-height: 100vh;
+    width: 100vw;
+}
+
+
+section#login{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    border-radius: 
+    var(--borda-superior-direita) 
+    var(--borda-superior-esquerda) var(--borda-inferior-esquerda)
+    var(--borda-inferior-direita);
+
+    transform: translate(-50%, -50%);
+    background-color: white;
+    
+    min-height: 450px;
+    max-width: 400px;
+    width: 95vw;
+
+    overflow: hidden;
+
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.449);
+
+    transition: width .3s, height .3s;
+    transition-timing-function: ease-in-out;
+
+}
+
+section#login, div#imagem{
+    display: block;
+}
+
+#login #imagem{
+    background: url('../../imagens/tartaruga-login.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    height: 350px;
+
+    width: 100%;
+}
+
+div#formulario{
+    padding: 5px 10px 20px;
+}
+
+div#formulario h1{
+    text-align: center;
+    margin-bottom: 9px;
+}
+
+#formulario p{
+    max-width: 390px;
+    margin: auto;
+    opacity: 95%;
+    font-size: clamp(0.8em, 1em, 2.1rem);
+}

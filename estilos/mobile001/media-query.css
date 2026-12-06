@@ -1,0 +1,76 @@
+@charset "UTF-8";
+
+/* Todas as demais medias */
+
+
+/* telas pequenas: 600px
+celular: 600px - 768px 
+tablet: 768px
+notebook/desktop pequeno: 992px - 1024px 
+pc grande: 1024 até 1280px;
+tv: 1280px até1536px */
+
+@media print{
+    main{
+        padding: 0px 20px
+    }
+    main::after{
+        content: "Impressão realizada a partirdo site xxx.com";
+        font-size: 1.1em;
+        font-family: serif;
+        text-decoration: underline;
+
+    }
+    main h1{
+        font-family:'Courier New', Courier, monospace;
+        text-shadow: none;
+        color: black;
+       
+    }
+    img#print{
+        display: block; 
+        border-bottom : 1px solid black;
+    }
+}
+
+@media screen and (max-width: 600px){
+    img#celular{
+        display:block;
+    }
+}
+
+/* TABLET */
+@media screen and (min-width: 600px) and (max-width: 992px){
+    body{
+        background-image: url("../imagens/back-tablet.jpg"); 
+    }
+    img#tablet{
+        display: block;
+    }
+
+}
+
+/* Computador grande */
+@media screen and (min-width: 992px) and (max-width: 1280px){
+    body{
+        background-image: url("../imagens/back-pc.jpg");
+    }
+    img#desktop{
+        display: block;
+    }
+
+}
+
+/* TVs */
+@media screen and (min-width: 1281px){ 
+    body{
+        background-image: url("../imagens/back-tv.jpg");
+    }
+    img#tv{
+        display: block;
+    }
+
+}
+
+
+

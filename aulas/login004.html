@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN - FORMULARIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    <link rel="stylesheet" href="../estilos/login004/login004.css">
+    <link rel="stylesheet" href="../estilos/login004/queries.css">
+</head>
+<body>
+    <!-- essa versão é eu acompanhando a solução do guanabara 
+     
+    05/12/2026 as 14:58 da tarde-->
+    <!-- FINALIZANDO - 06/12/2026 as 06:32 -->
+    
+    <main>
+        <section id="login">
+            <div id="imagem">
+
+                <!-- IMAGEM VIA CSS-->
+
+            </div>
+
+            <div id="formulario">
+                <h1>Login</h1>
+                <p>O login garante o seu acesso ao nosso jogo battle royale O login garante o seu acesso ao nosso jogo battle royale </p>
+                <form action="cadastro.php" method="post" autocomplete="on">
+                    <fieldset>
+                        <div class="campo">
+                            <span class="material-symbols-outlined icone">person</span>
+
+                            <input type="email" name="email" id="id_email" placeholder="Ex: usuario@gmail.com" maxlength="30" autocomplete="email" required>
+                            <label for="id_email">Login</label>
+                        </div>
+                        <div class="campo">
+                            <span class="material-symbols-outlined icone">key</span>
+                            <input type="password" name="senha" id="id_senha" placeholder="sua senha" minlength="8" maxlength="30" autocomplete="current-password" required>
+                            <label for="id_senha">Senha</label>
+                        </div>          
+                    </fieldset> 
+                    <input type="submit" value="Entrar"> <br>
+                    <a href="esqueci.html" target="_self" rel="next">
+                        Esqueci a senha <span class="material-symbols-outlined">mail</span>
+                    </a>
+                </form>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
