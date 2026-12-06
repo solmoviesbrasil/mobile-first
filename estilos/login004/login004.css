@@ -38,7 +38,7 @@ section#login{
     var(--borda-superior-esquerda) var(--borda-inferior-esquerda)
     var(--borda-inferior-direita);
 
-    transform: translate(-50%, -50%);
+    
     background-color: white;
 
     max-width: 400px;
@@ -48,6 +48,7 @@ section#login{
 
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.449);
 
+    transform: translate(-50%, -50%);
     transition: width .2s, height .2s;
     transition-timing-function: ease;
 
@@ -77,19 +78,20 @@ form fieldset{
 }
 
 div#formulario .campo{
-    position: relative;
     background-color: #5f2c82;
     color: white;
     border-radius: 5px;
     margin-bottom: 5px;
-    padding: 5px 0px 5px 10px;
+    padding: 4px 0px 10px 10px
 }
 
 .campo span{
-    position: absolute;
-    left: 5px;
-    top: 11px;
+    position: relative;
+    top: 7px;
+    left: 7px;
+    font-size: 1.8em;
 }
+
 
 .campo label{
     display: none;
@@ -112,7 +114,9 @@ div#formulario p{
     border-radius: 5px;
     margin-left: 23px;
     height: 35px;
-    width: 90%;
+
+    width: calc(100% - 70px);
+    
 }
 
 #formulario input:hover{
@@ -139,8 +143,9 @@ div#formulario p{
 }
 #formulario input[type=submit]:hover{
     box-shadow: 0 0 10px #086280c1;
-    transition: box-shadow 1s;
     background: rgb(8, 98, 128);
+    
+    transition: box-shadow 1s;
 
 }
 
