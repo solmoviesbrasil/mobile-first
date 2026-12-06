@@ -16,10 +16,11 @@
 
     section#login{
         max-width: 90vw;
+        width: 100%;
     }
 
     div#imagem{
-        min-height: 450px;
+        min-height: 350px;
         float: left;
         max-width: 40%;
         height: 100%;
@@ -27,11 +28,6 @@
     #formulario{
         float: right;
         width: 60%;
-    }
-    #formulario p{
-        max-width: 390px;
-        margin: auto;
-
     }
 
 }
@@ -42,7 +38,7 @@
         width: 100%;
     }
     div#imagem{
-        min-height: 450px;
+        min-height: 350px;
 
         float: right;
         max-width: 50%;

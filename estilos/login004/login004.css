@@ -28,7 +28,6 @@ main{
     width: 100vw;
 }
 
-
 section#login{
     position: absolute;
     left: 50%;
@@ -42,7 +41,7 @@ section#login{
     transform: translate(-50%, -50%);
     background-color: white;
     
-    min-height: 450px;
+
     max-width: 400px;
     width: 95vw;
 
@@ -50,8 +49,8 @@ section#login{
 
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.449);
 
-    transition: width .3s, height .3s;
-    transition-timing-function: ease-in-out;
+    transition: width .2s, height .2s;
+    transition-timing-function: ease;
 
 }
 
@@ -71,7 +70,30 @@ section#login, div#imagem{
 }
 
 div#formulario{
-    padding: 5px 10px 20px;
+    padding: 20px;
+}
+
+form fieldset{
+    border: none;
+}
+
+div#formulario .campo{
+    position: relative;
+    background-color: #5f2c82;
+    color: white;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    padding: 5px 0px 5px 10px;
+}
+
+.campo span{
+    position: absolute;
+    left: 5px;
+    top: 11px;
+}
+
+.campo label{
+    display: none;
 }
 
 div#formulario h1{
@@ -79,9 +101,81 @@ div#formulario h1{
     margin-bottom: 9px;
 }
 
-#formulario p{
-    max-width: 390px;
-    margin: auto;
+div#formulario p{
+    margin: 10px 0px;
+
+}
+
+#formulario fieldset input{
+    border: none;
+    outline: none;
+    padding-left: 10px;
+    border-radius: 5px;
+    margin-left: 23px;
+    height: 35px;
+    width: 90%;
+}
+
+#formulario input:hover{
+    cursor: pointer;
+}
+#formulario input:active{
+    cursor: grabbing;
+}
+
+#formulario input[type=submit]{    
+    display: block;
+    font-size: 1em;
+    border: none;
+
+    height: 40px;
+    width: 100%;
+
+    background: rgb(19, 134, 172);
+    color: white;
+    font-weight: bolder;
+    border-radius: 5px;
+    
+    margin-bottom: 5px;
+}
+#formulario input[type=submit]:hover{
+    box-shadow: 0 0 10px #086280c1;
+    transition: box-shadow 1s;
+    background: rgb(8, 98, 128);
+
+}
+
+form a.botao{
+    display: block;
+    text-align: center;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+
+    color: black;
+    font-weight: bolder;
+
+    text-decoration: none;
+
     opacity: 95%;
-    font-size: clamp(0.8em, 1em, 2.1rem);
+
+    border: 2px solid rgba(19, 134, 172, 0.42);
+    border-radius: 5px;
+}
+
+form a.botao:hover{
+    color: white;
+    background: rgb(8, 98, 128);
+    box-shadow: 0 0 10px rgba(8, 98, 128, 0.823);
+    transition: box-shadow 1s;
+}
+
+/* CLASSE */
+
+.destaque{
+    border-radius: 5px;
+    background-color: rgba(210, 105, 30, 0.153);
+    color: black;
+    font-weight: bolder;
+    padding: 0 5px;
 }
